@@ -1,0 +1,19 @@
+{
+  "name": "World Castle Atlas",
+  "short_name": "Castle Atlas",
+  "description": "Castles, castle ruins, palaces, châteaux and manor houses, forts and citadels, and city walls and gates from around the world, with a world map.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
